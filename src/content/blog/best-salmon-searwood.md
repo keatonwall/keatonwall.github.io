@@ -46,6 +46,8 @@ finish.
 
 ![The three salmon fillets finished on the Weber Searwood XL, browned on top with roasted lemon slices](/images/salmon-searwood-done.jpg)
 
+![A finished fillet pulled apart to show the moist, flaky inside, with the skin left behind on the foil](/images/salmon-searwood-flaky.jpg)
+
 ## Macros
 
 Estimated per serving, assuming a standard 6 oz (raw) salmon fillet with 1/2
