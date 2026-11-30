@@ -39,6 +39,8 @@ toward the sides. The 34 minutes got it to 135F for this fillet, but thickness
 is what really drives it, so go by temperature over time. A cheap probe
 thermometer takes the guessing out of it.
 
+![Three salmon fillets on foil in the Traeger, topped with lemon slices and butter, with a probe thermometer in the thickest one](/images/salmon-traeger-cooking.jpg)
+
 The untouched part matters. Leaving it alone is what gave it that even, flaky
 finish.
 
