@@ -44,6 +44,8 @@ temperature over time. A cheap probe thermometer takes the guessing out of it.
 The untouched part matters. Leaving it alone is what gave it that even, flaky
 finish.
 
+![The three salmon fillets finished on the Weber Searwood XL, browned on top with roasted lemon slices](/images/salmon-searwood-done.jpg)
+
 ## Macros
 
 Estimated per serving, assuming a standard 6 oz (raw) salmon fillet with 1/2
