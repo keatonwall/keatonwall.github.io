@@ -4,6 +4,7 @@ description: 'Traeger salmon with Malibu seasoning, a lot of lemon, and a little
 pubDate: 2026-08-10
 category: recipes
 tags: ['recipe', 'salmon', 'traeger', 'smoker', 'dinner']
+heroImage: /images/salmon-traeger-prep.jpg
 draft: false
 ---
 
