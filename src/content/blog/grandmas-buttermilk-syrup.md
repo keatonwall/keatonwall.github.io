@@ -48,3 +48,7 @@ them as ballpark numbers.
 - **Use a bigger pan than you think.** It foams up a lot when the baking soda
   goes in.
 - **Serve it right away.** The foam fades as it sits.
+
+## Goes well with
+
+- [Buttermilk waffles](/blog/buttermilk-waffles)

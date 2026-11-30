@@ -62,3 +62,7 @@ whipped cream are extra.
   to room temperature and stir gently before cooking.
 - **Leftovers:** 3-4 days in the fridge, or wrap each one and freeze for 2-3
   months.
+
+## Goes well with
+
+- [Grandma's buttermilk syrup](/blog/grandmas-buttermilk-syrup)
