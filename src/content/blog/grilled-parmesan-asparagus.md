@@ -8,7 +8,7 @@ draft: false
 ---
 
 I made this as a side for [the best salmon I've made](/blog/best-salmon-traeger).
-It's done on a regular gas grill, not the Traeger.
+It's done on a regular gas grill, not the smoker.
 
 ## Ingredients
 
@@ -37,6 +37,6 @@ them as ballpark numbers.
 
 ## Goes well with
 
-- [The best salmon I have made, on the Traeger](/blog/best-salmon-traeger)
+- [The best salmon I have made, on the Weber Searwood XL](/blog/best-salmon-traeger)
 - [Rice pilaf with beef stock](/blog/rice-pilaf)
 - [Blistered shishito peppers](/blog/blistered-shishito-peppers)

@@ -59,6 +59,6 @@ ingredient, so treat them as ballpark numbers.
 
 ## Goes well with
 
-- [The best salmon I have made, on the Traeger](/blog/best-salmon-traeger)
+- [The best salmon I have made, on the Weber Searwood XL](/blog/best-salmon-traeger)
 - [Grilled parmesan asparagus](/blog/grilled-parmesan-asparagus)
 - [Blistered shishito peppers](/blog/blistered-shishito-peppers)

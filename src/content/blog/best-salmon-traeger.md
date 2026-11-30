@@ -1,10 +1,10 @@
 ---
-title: 'The best salmon I have made, on the Traeger'
-description: 'Traeger salmon with Malibu seasoning, a lot of lemon, and a little butter, cooked 34 minutes untouched at 350F.'
+title: 'The best salmon I have made, on the Weber Searwood XL'
+description: 'Smoked salmon on the Weber Searwood XL with Malibu seasoning, a lot of lemon, and a little butter, cooked 34 minutes untouched at 350F.'
 pubDate: 2026-08-10
 category: recipes
-tags: ['recipe', 'salmon', 'traeger', 'smoker', 'dinner']
-heroImage: /images/salmon-traeger-prep.jpg
+tags: ['recipe', 'salmon', 'weber', 'searwood', 'smoker', 'dinner']
+heroImage: /images/salmon-searwood-prep.jpg
 draft: false
 ---
 
@@ -27,7 +27,7 @@ peppers. Each of those has its own post now, linked at the bottom.
 
 **Cook:**
 
-- Heat the Traeger to **350F**. I used Kirkland Signature pellets, the Oak,
+- Heat the Weber Searwood XL to **350F**. I used Kirkland Signature pellets, the Oak,
   Hickory, Maple, and Cherry blend.
 - Put the salmon on (still on the foil) and cook **34 minutes, untouched.** No
   flipping, no checking, no poking.
@@ -39,7 +39,7 @@ toward the sides. The 34 minutes got it to 135F for this fillet, but thickness
 is what really drives it, so go by temperature over time. A cheap probe
 thermometer takes the guessing out of it.
 
-![Three salmon fillets on foil in the Traeger, topped with lemon slices and butter, with a probe thermometer in the thickest one](/images/salmon-traeger-cooking.jpg)
+![Three salmon fillets on foil in the Weber Searwood XL, topped with lemon slices and butter, with a probe thermometer in the thickest one](/images/salmon-searwood-cooking.jpg)
 
 The untouched part matters. Leaving it alone is what gave it that even, flaky
 finish.
