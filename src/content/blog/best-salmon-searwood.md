@@ -1,6 +1,6 @@
 ---
 title: 'The best salmon I have made, on the Weber Searwood XL'
-description: 'Smoked salmon on the Weber Searwood XL with Malibu seasoning, a lot of lemon, and a little butter, cooked 31 to 34 minutes untouched at 350F.'
+description: 'Smoked salmon on the Weber Searwood XL with Malibu seasoning, a lot of lemon, and a little butter, cooked 30 to 35 minutes untouched at 350F.'
 pubDate: 2026-08-10
 category: recipes
 tags: ['recipe', 'salmon', 'weber', 'searwood', 'smoker', 'dinner']
@@ -29,15 +29,15 @@ peppers. Each of those has its own post now, linked at the bottom.
 
 - Heat the Weber Searwood XL to **350F**. I used Kirkland Signature pellets, the Oak,
   Hickory, Maple, and Cherry blend.
-- Put the salmon on (still on the foil) and cook **31 to 34 minutes, untouched.** No
+- Put the salmon on (still on the foil) and cook **30 to 35 minutes, untouched.** No
   flipping, no checking, no poking.
 - Pull it at **135F in the thickest part.** That was the perfect doneness for
   this cook, moist and just flaky.
 
 My fillet was about 1 to 1.5 inches thick in the center and tapered thinner
-toward the sides. On the Searwood, 31 to 34 minutes gets it to 135F for a fillet like this, but thickness
-is what really drives it, so go by temperature over time. A cheap probe
-thermometer takes the guessing out of it.
+toward the sides. On the Searwood, 30 to 35 minutes gets it to 135F. Where it
+lands in that range comes down to how thick the fillets are, so go by
+temperature over time. A cheap probe thermometer takes the guessing out of it.
 
 ![Three salmon fillets on foil in the Weber Searwood XL, topped with lemon slices and butter, with a probe thermometer in the thickest one](/images/salmon-searwood-cooking.jpg)
 
@@ -69,6 +69,6 @@ leaner, closer to 330 calories and 19g fat per fillet with the butter.
 - [Grilled parmesan asparagus](/blog/grilled-parmesan-asparagus)
 - [Blistered shishito peppers](/blog/blistered-shishito-peppers)
 
-On timing: the salmon runs 31 to 34 minutes and the pilaf 25 to 30, so start the
+On timing: the salmon runs 30 to 35 minutes and the pilaf 25 to 30, so start the
 salmon first, then the pilaf, then the asparagus. Do the shishitos last, right
 before eating, since they're quick and best straight out of the pan.
