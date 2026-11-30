@@ -8,7 +8,7 @@ draft: false
 ---
 
 These were the surprise of the night when I made
-[the best salmon I've made](/blog/best-salmon-traeger). So good, and about the
+[the best salmon I've made](/blog/best-salmon-searwood). So good, and about the
 easiest thing on the table.
 
 ## Steps
@@ -38,6 +38,6 @@ of oil, so treat them as ballpark numbers.
 
 ## Goes well with
 
-- [The best salmon I have made, on the Weber Searwood XL](/blog/best-salmon-traeger)
+- [The best salmon I have made, on the Weber Searwood XL](/blog/best-salmon-searwood)
 - [Rice pilaf with beef stock](/blog/rice-pilaf)
 - [Grilled parmesan asparagus](/blog/grilled-parmesan-asparagus)

@@ -7,7 +7,10 @@ export default defineConfig({
   site: 'https://www.keatonwall.com',
   integrations: [sitemap()],
   // Recipes to Try moved under the Recipes tab.
-  redirects: { '/to-try': '/recipes/to-try' },
+  redirects: {
+    '/to-try': '/recipes/to-try',
+    '/blog/best-salmon-traeger': '/blog/best-salmon-searwood',
+  },
   markdown: {
     shikiConfig: {
       // Light + dark code themes; CSS in global.css toggles between them.

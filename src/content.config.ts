@@ -31,7 +31,7 @@ const toTry = defineCollection({
     note: z.string().optional(),
     addedDate: z.coerce.date(),
     tried: z.boolean().default(false),
-    // Slug of the blog post written about it, e.g. best-salmon-traeger.
+    // Slug of the blog post written about it, e.g. best-salmon-searwood.
     post: z.string().optional(),
   }),
 });
