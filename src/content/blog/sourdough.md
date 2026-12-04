@@ -128,15 +128,17 @@ the bread stays soft for about 5 days.
 
 ## Macros
 
-Estimated per slice, assuming the loaf is cut into 12 slices:
+Estimated per 85g slice (a good-size slice; the loaf gives about 11):
 
 | Calories | Protein | Carbs | Fat |
 |---|---|---|---|
-| ~180 | 7.5g | 34g (about 1g fiber) | 1g |
+| ~200 | 8g | 38g (about 1g fiber) | 1g |
 
-That's based on about 560g of flour in the loaf (the 500g in the dough plus the
-flour in 125g of starter, assuming a starter that's half flour and half water)
-and 30g of vital wheat gluten. The gluten adds about 2g of protein per slice.
+The whole loaf works out to about 2,140 calories, 90g protein, 412g carbs and
+10g fat. That's from about 560g of flour (the 500g in the dough plus the flour
+in 125g of starter, assuming a starter that's half flour and half water) and 30g
+of vital wheat gluten. The raw dough weighs about 1,057g, and I'm assuming it
+loses about 12% of that as water in the oven, for a baked loaf around 930g.
 Mix-ins aren't included. These are estimates from standard nutrition data, so
 treat them as ballpark numbers.
 
