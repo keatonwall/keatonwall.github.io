@@ -1,0 +1,137 @@
+---
+title: 'Our tried and true sourdough'
+description: 'The sourdough we make on repeat: feeding the starter, stretch and folds, an overnight cold proof, and baking as a round loaf or a sandwich loaf.'
+pubDate: 2026-12-04
+category: recipes
+tags: ['recipe', 'bread', 'sourdough', 'baking']
+draft: false
+---
+
+This is the sourdough we make over and over. It takes most of two days start to
+finish, but almost all of that is waiting. The hands-on parts are short.
+
+It makes one loaf. You can bake it as a traditional round in a cast iron pan or
+as a rectangle in a metal loaf pan.
+
+## Feeding the starter
+
+1. Take the starter out of the fridge a couple of hours before feeding it.
+2. Feed it 1 cup of flour for 1 loaf, or 1 1/2 cups for 2 loaves. Add warm water
+   until it's the consistency of thick pancake batter.
+3. Put a rubber band around the jar at the level of the starter. That's how
+   you'll tell when it has doubled.
+4. Set the lid loosely on top so it gets airflow while it activates.
+5. Keep it in a room that's room temperature or warmer. It should double in 3 to
+   6 hours depending on how warm it is. I wrap a small electric heating pad on
+   low around the jar, which helps it grow faster.
+6. It's active and ready when it has doubled in size and is bubbly. **Don't let
+   it grow past double**, or it can fall and you'll have to start over.
+
+Plan on roughly 1 cup of active starter per loaf. Whatever you don't use goes
+back in the fridge with the lid sealed.
+
+**Timing example:** take the starter out at noon and feed it by 2 pm. It should
+be doubled somewhere between 5 and 8 pm.
+
+## Ingredients
+
+Mix these in a large bowl, in this order:
+
+- 390g warm water
+- 125g active starter
+- 500g flour
+- 12g sea salt
+- 30g vital wheat gluten
+
+## Mixing and stretch and folds
+
+1. Mix everything together and let the dough sit for 30 minutes.
+2. Wet your hands and stretch and fold the dough for a couple of minutes. Cover
+   the bowl with plastic wrap and a kitchen towel and let it sit for 30 minutes.
+3. Repeat the stretch and fold, then rest, 3 to 4 times, until the dough is no
+   longer sticky. This takes about 2 hours total. **Always use wet hands**, and
+   keep the dough covered with the plastic wrap and towel between rounds.
+
+## Bulk rise
+
+Cover the bowl with plastic wrap and a kitchen towel and set it in the oven with
+just the oven light on. Let it rise for about 5 hours, until it has doubled.
+
+Don't let it over-rise (no more than double). If it goes too far, it falls and
+you end up with a very dense loaf.
+
+## Shaping
+
+1. Dust the counter with a couple tablespoons of flour.
+2. Turn the risen dough out onto the counter. It should be very webby.
+3. Stretch it with your hands into a rough circle about 1/4 inch thick. It
+   doesn't need to be a perfect circle.
+4. Shape it by pulling each side into the middle and over the others.
+
+Shaping takes some practice, and the loaves get better every time. I'd watch a
+YouTube video or two and pick the method you like best.
+
+Shaping is also when you add mix-ins. A couple of our favorites are cheddar
+jalapeño and cinnamon chip.
+
+5. Put the shaped dough in a floured, muslin-lined proofing basket. Use a
+   rectangle basket if you'll bake it in a loaf pan, or a round basket for a
+   traditional round loaf in cast iron.
+6. Cover the basket with a clean plastic shower cap (a trick from my
+   mother-in-law that keeps the moisture in), then a kitchen towel.
+7. Put it in the fridge for at least 18 hours. We like 24 hours because it makes
+   the bread more sour. You can leave it even longer if you like it tangier.
+
+## Baking
+
+**Round loaf in cast iron**
+
+1. Put the cast iron pan, with its lid, in the oven before you preheat. Preheat
+   to 450°F.
+2. Turn the dough out of the basket onto a sheet of parchment paper on the
+   counter.
+3. Score the top however you like.
+4. Lower the dough on its parchment into the hot pan. Add about 1 cup of ice
+   around and under the parchment, keeping it from touching the dough. Put the
+   lid on and put it in the oven.
+5. Bake at 450°F for 30 minutes.
+6. Take the lid off and bake another 12 to 15 minutes, until the top is golden
+   brown.
+
+**Rectangle loaf in loaf pans**
+
+1. Grease two metal loaf pans. One holds the dough and the other goes on top as
+   a lid. They don't need to go in the oven while it preheats. Preheat to 450°F.
+2. Turn the dough out of the basket into one of the greased pans.
+3. Score the top however you like.
+4. Set the second loaf pan upside down on top and put it in the oven.
+5. Bake at 450°F for 30 minutes.
+6. Take off the top pan and bake another 12 to 15 minutes, until the top is
+   golden brown.
+
+Take the bread out of the pan and let it cool on a cooling rack.
+
+## Storage
+
+There's no need to cover the bread until you've cut into it. After that, we just
+set it on the counter cut side down. The crust acts as a moisture barrier, and
+the bread stays soft for about 5 days.
+
+## Macros
+
+Estimated per slice, assuming the loaf is cut into 12 slices:
+
+| Calories | Protein | Carbs | Fat |
+|---|---|---|---|
+| ~180 | 7.5g | 34g (about 1g fiber) | 1g |
+
+That's based on about 560g of flour in the loaf (the 500g in the dough plus the
+flour in 125g of starter, assuming a starter that's half flour and half water)
+and 30g of vital wheat gluten. The gluten adds about 2g of protein per slice.
+Mix-ins aren't included. These are estimates from standard nutrition data, so
+treat them as ballpark numbers.
+
+## Need a starter?
+
+If you don't have a starter yet, Amy Bakes Bread has a guide to
+[sourdough starter ratios](https://amybakesbread.com/sourdough-starter-ratios/).
