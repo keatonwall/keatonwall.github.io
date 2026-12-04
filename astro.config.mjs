@@ -10,6 +10,7 @@ export default defineConfig({
   redirects: {
     '/to-try': '/recipes/to-try',
     '/blog/best-salmon-traeger': '/blog/best-salmon-searwood',
+    '/blog/tried-and-true-sourdough': '/blog/sourdough',
   },
   markdown: {
     shikiConfig: {
