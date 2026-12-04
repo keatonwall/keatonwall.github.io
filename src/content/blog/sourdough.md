@@ -72,8 +72,13 @@ you end up with a very dense loaf.
    doesn't need to be a perfect circle.
 4. Shape it by pulling each side into the middle and over the others.
 
-Shaping takes some practice, and the loaves get better every time. I'd watch a
-YouTube video or two and pick the method you like best.
+Shaping takes some practice, and the loaves get better every time. These are the
+two videos we use:
+
+- [Rectangle sandwich loaf](https://www.youtube.com/watch?v=dN8hoIMEqRM), baked
+  in a metal loaf pan
+- [Round loaf (boule)](https://www.youtube.com/watch?v=Bker6L4MGZc), baked in
+  cast iron
 
 Shaping is also when you add mix-ins. A couple of our favorites are cheddar
 jalapeño and cinnamon chip.
