@@ -35,7 +35,7 @@ be doubled somewhere between 5 and 8 pm.
 
 ## Ingredients
 
-Mix these in a large bowl, in this order:
+Mix these in a large bowl, in this order (makes one loaf; double it for two, and so on):
 
 - 390g warm water
 - 125g active starter
