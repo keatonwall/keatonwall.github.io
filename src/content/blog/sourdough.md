@@ -13,6 +13,10 @@ finish, but almost all of that is waiting. The hands-on parts are short.
 It makes one loaf. You can bake it as a traditional round in a cast iron pan or
 as a rectangle in a metal loaf pan.
 
+**You'll need a kitchen scale.** The dough is measured in grams, and weighing
+is what makes it come out the same every time. A basic one is about $10 on
+[Amazon](https://a.co/d/0eg84sYg).
+
 ## Feeding the starter
 
 1. Take the starter out of the fridge a couple of hours before feeding it.
