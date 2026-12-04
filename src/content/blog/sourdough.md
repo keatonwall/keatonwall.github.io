@@ -78,10 +78,10 @@ YouTube video or two and pick the method you like best.
 Shaping is also when you add mix-ins. A couple of our favorites are cheddar
 jalapeño and cinnamon chip.
 
-5. Put the shaped dough in a floured, muslin-lined proofing basket. Use a
-   rectangle basket if you'll bake it in a loaf pan, or a round basket for a
+5. Put the shaped dough in a floured, muslin-lined banneton basket. Use a
+   rectangle banneton if you'll bake it in a loaf pan, or a round banneton for a
    traditional round loaf in cast iron.
-6. Cover the basket with a clean plastic shower cap (a trick from my
+6. Cover the banneton with a clean plastic shower cap (a trick from my
    mother-in-law that keeps the moisture in), then a kitchen towel.
 7. Put it in the fridge for at least 18 hours. We like 24 hours because it makes
    the bread more sour. You can leave it even longer if you like it tangier.
@@ -92,7 +92,7 @@ jalapeño and cinnamon chip.
 
 1. Put the cast iron pan, with its lid, in the oven before you preheat. Preheat
    to 450°F.
-2. Turn the dough out of the basket onto a sheet of parchment paper on the
+2. Turn the dough out of the banneton onto a sheet of parchment paper on the
    counter.
 3. Score the top however you like.
 4. Lower the dough on its parchment into the hot pan. Add about 1 cup of ice
@@ -106,7 +106,7 @@ jalapeño and cinnamon chip.
 
 1. Grease two metal loaf pans. One holds the dough and the other goes on top as
    a lid. They don't need to go in the oven while it preheats. Preheat to 450°F.
-2. Turn the dough out of the basket into one of the greased pans.
+2. Turn the dough out of the banneton into one of the greased pans.
 3. Score the top however you like.
 4. Set the second loaf pan upside down on top and put it in the oven.
 5. Bake at 450°F for 30 minutes.
