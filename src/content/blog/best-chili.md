@@ -39,9 +39,9 @@ Makes 8 servings (about 1½ cups each).
 
 1. In a large pan, brown the onion, jalapeño, bell pepper, and garlic with
    **1½ tablespoons** of the chili powder and the cumin.
-2. Add the ground beef and brown it with the veggies. Drain the fat.
-3. Transfer it all to the crockpot, add everything else (including the rest of
-   the chili powder), and stir.
+2. In a separate pan, brown the ground beef and drain the fat.
+3. Add the veggies, the beef, and everything else (including the rest of the
+   chili powder) to the crockpot and stir.
 4. Cook on **low for 8 hours**.
 5. Top with cheddar, green onions, cilantro, or whatever you like.
 
