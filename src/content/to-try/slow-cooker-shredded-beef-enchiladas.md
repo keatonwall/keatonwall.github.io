@@ -35,6 +35,16 @@ Saved in case the original page goes away.
 7. Pour as much sauce as you like over the enchiladas and top with the rest of the cheese. Bake 30 minutes, until bubbly.
 8. Serve with pico de gallo, sour cream, avocado, chopped cilantro or green onions, and a side of Mexican rice.
 
+### Macros
+
+Estimated per enchilada (makes 12 with flour tortillas):
+
+| Calories | Protein | Carbs | Fat |
+|---|---|---|---|
+| ~425 | 27g | 28g (about 2g fiber) | 22g |
+
+Whole pan is about 5,100 kcal, 326g protein, 338g carbs, 268g fat. Estimates from standard nutrition data for each ingredient: 2½ pounds raw chuck roast, twelve 8-inch flour tortillas, both cups of cheese, and all of the sauce. Skimming the fat off the sauce or using corn tortillas brings it down. Toppings not included.
+
 ### Notes
 
 - **Instant Pot:** prepare the beef and sauce the same way, then cook on Manual/High Pressure for 75 minutes with a 10-minute natural release. Assemble and bake as above.
