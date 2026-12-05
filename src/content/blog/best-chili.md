@@ -1,15 +1,15 @@
 ---
 title: 'The best chili'
-description: 'Ground beef, beans, beer, and an hour on the stove. My go-to pot of chili.'
+description: 'Ground beef, beans, beer, and 8 hours in the crockpot. My go-to pot of chili.'
 pubDate: 2026-11-15
 category: recipes
 tags: ['recipe', 'chili', 'dinner', 'beef', 'soup']
 draft: false
 ---
 
-I've made this and I love it. It's a classic beef and bean chili that comes
-together in one pot, and most of the time is just letting it simmer. It's even
-better the next day.
+I've made this and I love it. It's a classic beef and bean chili: brown
+everything in a pan, then let the crockpot do the rest. It's even better the
+next day.
 
 The recipe comes from Holly at
 [Spend With Pennies](https://www.spendwithpennies.com/the-best-chili-recipe/).
@@ -37,12 +37,12 @@ Makes 8 servings (about 1½ cups each).
 
 ## Steps
 
-1. Mix the ground beef with **1½ tablespoons** of the chili powder.
-2. Brown the beef in a large pot with the onion, jalapeño, and garlic. Drain
-   the fat.
-3. Add everything else and bring it to a boil.
-4. Turn it down and simmer uncovered **45-60 minutes**, until it's as thick as
-   you like it.
+1. In a large pan, brown the onion, jalapeño, bell pepper, and garlic with
+   **1½ tablespoons** of the chili powder and the cumin.
+2. Add the ground beef and brown it with the veggies. Drain the fat.
+3. Transfer it all to the crockpot, add everything else (including the rest of
+   the chili powder), and stir.
+4. Cook on **low for 8 hours**.
 5. Top with cheddar, green onions, cilantro, or whatever you like.
 
 ## Macros
