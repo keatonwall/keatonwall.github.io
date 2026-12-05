@@ -19,7 +19,7 @@ Here's how I make it.
 
 Makes 8 servings (about 1½ cups each).
 
-- 2 pounds lean ground beef
+- 2 pounds lean ground beef (I use 93/7)
 - 1 onion, diced
 - 1 jalapeño, seeded and finely diced
 - 4 cloves garlic, minced
@@ -51,10 +51,10 @@ Estimated per bowl (about 1½ cups, 8 servings), without toppings:
 
 | Calories | Protein | Carbs | Fat |
 |---|---|---|---|
-| ~300 | 27g | 19g (about 5g fiber) | 12g |
+| ~270 | 29g | 19g (about 5g fiber) | 9g |
 
 These are estimates from standard nutrition data for each ingredient, assuming
-90/10 ground beef and counting the brown sugar and beer, so treat them as
+93/7 ground beef and counting the brown sugar and beer, so treat them as
 ballpark numbers. Cheese and sour cream add up fast.
 
 ## Notes
