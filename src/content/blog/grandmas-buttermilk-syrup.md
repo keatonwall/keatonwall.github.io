@@ -9,7 +9,7 @@ draft: false
 
 I've made this and I love it. It's a buttery, caramel-like syrup that foams up
 when you add the baking soda, and the foam is the best part. It goes on my
-[buttermilk waffles](/blog/buttermilk-waffles), and it's great on French toast
+[buttermilk waffles](/recipes/buttermilk-waffles), and it's great on French toast
 or pancakes too.
 
 The recipe comes from Katie Madrian on
@@ -51,4 +51,4 @@ them as ballpark numbers.
 
 ## Goes well with
 
-- [Buttermilk waffles](/blog/buttermilk-waffles)
+- [Buttermilk waffles](/recipes/buttermilk-waffles)

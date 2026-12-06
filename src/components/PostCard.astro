@@ -1,6 +1,7 @@
 ---
 import FormattedDate from './FormattedDate.astro';
 import CategoryBadge from './CategoryBadge.astro';
+import { postUrl } from '../consts';
 
 interface Props {
   id: string;
@@ -17,7 +18,7 @@ const { id, title, description, pubDate, category } = Astro.props;
     <CategoryBadge category={category} />
     <FormattedDate date={pubDate} />
   </div>
-  <h3><a href={`/blog/${id}`}>{title}</a></h3>
+  <h3><a href={postUrl(id, category)}>{title}</a></h3>
   <p class="muted">{description}</p>
 </article>
 

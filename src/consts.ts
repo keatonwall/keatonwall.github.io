@@ -40,3 +40,8 @@ export const NAV_LINKS = [
   { href: '/search', label: 'Search' },
   { href: '/about', label: 'About' },
 ];
+
+// Recipe posts live at /recipes/<slug>; everything else at /blog/<slug>.
+export function postUrl(id: string, category: string): string {
+  return category === 'recipes' ? `/recipes/${id}` : `/blog/${id}`;
+}

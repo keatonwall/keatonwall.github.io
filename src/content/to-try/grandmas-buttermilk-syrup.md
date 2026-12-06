@@ -22,7 +22,7 @@ Saved in case the original page goes away. Makes 6 servings. 5 minutes of prep, 
 1. Heat the sugar, buttermilk, and butter in a small saucepan over medium heat until the mixture starts to boil, about 5 minutes.
 2. Remove from the heat and stir in the baking soda and vanilla until incorporated.
 
-**How I make it:** as written, no changes. It goes on my [buttermilk waffles](/blog/buttermilk-waffles).
+**How I make it:** as written, no changes. It goes on my [buttermilk waffles](/recipes/buttermilk-waffles).
 
 ### Notes
 

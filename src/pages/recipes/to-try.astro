@@ -71,7 +71,7 @@ const sections = [
                       Added <FormattedDate date={data.addedDate} />
                     </span>
                     {data.post && postIds.has(data.post) && (
-                      <a href={`/blog/${data.post}`}>Read my write-up</a>
+                      <a href={`/recipes/${data.post}`}>Read my write-up</a>
                     )}
                   </p>
                   {data.note && <p class="note">{data.note}</p>}

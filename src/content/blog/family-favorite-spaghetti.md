@@ -31,13 +31,12 @@ Estimated per serving (1/6 of the batch):
 
 | Calories | Protein | Carbs | Fat |
 |---|---|---|---|
-| ~385 | 33g | 41g (about 8g fiber) | 10g |
+| ~405 | 32g | 39g (about 6g fiber) | 13g |
 
-These are estimates for the whole batch divided by 6: 12 oz of red lentil
-spaghetti (label: 200 calories and 14g protein per 2 oz), 1 pound of raw 97/3
-beef, and the full jar of sauce. I couldn't find a published label for the
-Creamy Rosa, so the sauce uses Rao's vodka sauce numbers (about 100 calories
-per 1/2 cup). Check the jar if you want them exact.
+These are estimates for the whole batch divided by 6: the full 28 oz jar of
+sauce (label: 120 calories, 9g fat, 6g carbs, 2g protein per 1/2 cup, about 6.35
+cups' worth), 12 oz of red lentil spaghetti (label: 200 calories and 14g protein
+per 2 oz), and 1 pound of raw 97/3 beef. Caesar salad not included.
 
 ## Notes
 

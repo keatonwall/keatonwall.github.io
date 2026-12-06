@@ -62,6 +62,9 @@ The **Recipes** nav tab (`src/pages/recipes/`) has two sub-tabs (`RecipeTabs.ast
 **Tried and True** (`/recipes`: blog posts with `category: recipes`, plus saved
 recipes marked `tried` that have no write-up) and **To Try** (`/recipes/to-try`:
 saved recipes not yet tried). Writing (`/blog`) leaves out the `recipes` category.
+Recipe posts are served at `/recipes/<slug>` (`src/pages/recipes/[...slug].astro`); all other posts at
+`/blog/<slug>`. Build post links with `postUrl()` from `src/consts.ts`, and link to recipes as `/recipes/<slug>`.
+Old `/blog/<recipe>` URLs redirect via `astro.config.mjs` (Keaton, 2026-12-06): a new recipe needs no redirect.
 `/to-try` redirects to `/recipes/to-try` (astro.config.mjs).
 
 **Every recipe post gets a `## Macros` section** (Keaton, 2026-11-15): estimated

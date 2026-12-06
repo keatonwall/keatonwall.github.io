@@ -13,7 +13,7 @@ better.
 
 The recipe comes from Kristyn at
 [Lil' Luna](https://lilluna.com/buttermilk-waffles/). I make it as written. I
-top them with [Grandma's buttermilk syrup](/blog/grandmas-buttermilk-syrup).
+top them with [Grandma's buttermilk syrup](/recipes/grandmas-buttermilk-syrup).
 
 ## Ingredients
 
@@ -65,4 +65,4 @@ whipped cream are extra.
 
 ## Goes well with
 
-- [Grandma's buttermilk syrup](/blog/grandmas-buttermilk-syrup)
+- [Grandma's buttermilk syrup](/recipes/grandmas-buttermilk-syrup)

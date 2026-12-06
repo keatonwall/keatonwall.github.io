@@ -53,7 +53,9 @@ const { title, description, pubDate, updatedDate, category, tags = [], heroImage
       )
     }
 
-    <p class="back"><a href="/blog">← All writing</a></p>
+    {category === 'recipes'
+      ? <p class="back"><a href="/recipes">← All recipes</a></p>
+      : <p class="back"><a href="/blog">← All writing</a></p>}
   </article>
 </BaseLayout>
 

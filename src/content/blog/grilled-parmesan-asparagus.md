@@ -7,7 +7,7 @@ tags: ['recipe', 'asparagus', 'grilling', 'side-dish', 'vegetables']
 draft: false
 ---
 
-I made this as a side for [the best salmon I've made](/blog/best-salmon-searwood).
+I made this as a side for [the best salmon I've made](/recipes/best-salmon-searwood).
 It's done on a regular gas grill, not the smoker.
 
 ## Ingredients
@@ -37,6 +37,6 @@ them as ballpark numbers.
 
 ## Goes well with
 
-- [The best salmon I have made, on the Weber Searwood XL](/blog/best-salmon-searwood)
-- [Rice pilaf with beef stock](/blog/rice-pilaf)
-- [Blistered shishito peppers](/blog/blistered-shishito-peppers)
+- [The best salmon I have made, on the Weber Searwood XL](/recipes/best-salmon-searwood)
+- [Rice pilaf with beef stock](/recipes/rice-pilaf)
+- [Blistered shishito peppers](/recipes/blistered-shishito-peppers)

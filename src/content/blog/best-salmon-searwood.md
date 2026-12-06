@@ -69,9 +69,9 @@ leaner, closer to 330 calories and 19g fat per fillet with the butter.
 
 ## Goes well with
 
-- [Rice pilaf with beef stock](/blog/rice-pilaf)
-- [Grilled parmesan asparagus](/blog/grilled-parmesan-asparagus)
-- [Blistered shishito peppers](/blog/blistered-shishito-peppers)
+- [Rice pilaf with beef stock](/recipes/rice-pilaf)
+- [Grilled parmesan asparagus](/recipes/grilled-parmesan-asparagus)
+- [Blistered shishito peppers](/recipes/blistered-shishito-peppers)
 
 On timing: the salmon runs 30 to 35 minutes and the pilaf 25 to 30, so start the
 salmon first, then the pilaf, then the asparagus. Do the shishitos last, right

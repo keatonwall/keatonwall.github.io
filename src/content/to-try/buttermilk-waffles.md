@@ -28,7 +28,7 @@ Saved in case the original page goes away. Makes 6 servings. 10 minutes of prep,
 3. Add the flour mixture to the wet ingredients and whisk until just combined (a few small lumps should remain). Fold in the vanilla. Let the batter rest 10 minutes.
 4. Preheat and grease the waffle iron. Add enough batter to reach about ½ inch from the edge, usually ⅓ to ½ cup depending on the waffle maker. Cook until golden and crisp. The waffle is usually close to done when the steam slows significantly. Top with maple syrup, whipped cream, and berries.
 
-**How I make it:** as written, no changes. I top them with [Grandma's buttermilk syrup](/blog/grandmas-buttermilk-syrup).
+**How I make it:** as written, no changes. I top them with [Grandma's buttermilk syrup](/recipes/grandmas-buttermilk-syrup).
 
 ### Notes
 
