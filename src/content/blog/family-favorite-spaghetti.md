@@ -38,6 +38,11 @@ sauce (label: 120 calories, 9g fat, 6g carbs, 2g protein per 1/2 cup, about 6.35
 cups' worth), 12 oz of red lentil spaghetti (label: 200 calories and 14g protein
 per 2 oz), and 1 pound of raw 97/3 beef. Caesar salad not included.
 
+Weighing your bowl? The cooked meat and sauce together come to about 1,074g
+for the batch (about 179g per serving). Per 100g of meat sauce: about 116
+calories, 10g protein, 3.5g carbs, 6.6g fat. Each 2 oz (dry) of the red lentil
+spaghetti adds 200 calories, 14g protein, 33g carbs (5g fiber), 1g fat.
+
 ## Notes
 
 - **Goes well with Caesar salad.**
