@@ -33,7 +33,8 @@ Makes 8 servings (about 1½ cups each).
 - 1 cup beer
 - 1 tablespoon tomato paste
 - 1 tablespoon brown sugar (optional)
-- Salt and pepper to taste
+- 1 to 2 teaspoons salt
+- 1 teaspoon black pepper
 
 ## Steps
 
