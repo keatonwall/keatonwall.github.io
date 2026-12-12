@@ -24,7 +24,7 @@ Makes 6 servings.
 - 2 teaspoons baking powder
 - 1 teaspoon baking soda
 - ½ teaspoon salt
-- 2 cups buttermilk, room temperature
+- 2 cups buttermilk, room temperature ([or make your own](/recipes/homemade-buttermilk))
 - ⅓ cup butter, melted
 - 2 eggs
 - 1 teaspoon vanilla extract
@@ -66,3 +66,4 @@ whipped cream are extra.
 ## Goes well with
 
 - [Grandma's buttermilk syrup](/recipes/grandmas-buttermilk-syrup)
+- [Homemade buttermilk](/recipes/homemade-buttermilk)

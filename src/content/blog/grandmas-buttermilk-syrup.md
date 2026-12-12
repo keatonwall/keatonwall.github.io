@@ -21,7 +21,7 @@ I make it as written.
 Makes 6 servings.
 
 - 1 cup white sugar
-- ½ cup buttermilk
+- ½ cup buttermilk ([or make your own](/recipes/homemade-buttermilk))
 - ½ cup butter
 - 1 teaspoon baking soda
 - 1 teaspoon vanilla extract
@@ -52,3 +52,4 @@ them as ballpark numbers.
 ## Goes well with
 
 - [Buttermilk waffles](/recipes/buttermilk-waffles)
+- [Homemade buttermilk](/recipes/homemade-buttermilk)
