@@ -19,15 +19,25 @@ is what makes it come out the same every time. A basic one is about $10 on
 
 ## Feeding the starter
 
+**Tip: use a proof box.** We keep our home cold, so I use this
+[bread proofing box](https://www.amazon.com/dp/B0DGFBRZP9) for both activating the
+starter and the bulk rise. It holds a set temperature, so the timing is much more
+predictable than a cold kitchen.
+
+A proof box can speed things up dramatically, so check on it often. Never let the
+starter or the dough grow more than double in one session. At 85°F, our bulk rise
+usually takes just over 3 hours.
+
 1. Take the starter out of the fridge a couple of hours before feeding it.
 2. Feed it 1 cup of flour for 1 loaf, or 1 1/2 cups for 2 loaves. Add warm water
    until it's the consistency of thick pancake batter.
 3. Put a rubber band around the jar at the level of the starter. That's how
    you'll tell when it has doubled.
 4. Set the lid loosely on top so it gets airflow while it activates.
-5. Keep it in a room that's room temperature or warmer. It should double in 3 to
-   6 hours depending on how warm it is. I wrap a small electric heating pad on
-   low around the jar, which helps it grow faster.
+5. Keep it in the proof box, or a room that's room temperature or warmer. It
+   should double in 3 to 6 hours depending on how warm it is. Without a proof
+   box, a small electric heating pad on low wrapped around the jar helps it grow
+   faster.
 6. It's active and ready when it has doubled in size and is bubbly. **Don't let
    it grow past double**, or it can fall and you'll have to start over.
 
@@ -58,8 +68,10 @@ Mix these in a large bowl, in this order (makes one loaf; double it for two, and
 
 ## Bulk rise
 
-Cover the bowl with plastic wrap and a kitchen towel and set it in the oven with
-just the oven light on. Let it rise for about 5 hours, until it has doubled.
+Cover the bowl with plastic wrap and a kitchen towel and set it in the proof box
+(or in the oven with just the oven light on). Let it rise until it has doubled:
+just over 3 hours in the proof box at 85°F, or about 5 hours with the oven light.
+Start checking early in the proof box.
 
 Don't let it over-rise (no more than double). If it goes too far, it falls and
 you end up with a very dense loaf.
