@@ -30,6 +30,7 @@ Makes 10 sandwiches.
 - 1 tablespoon onion powder
 - 1 teaspoon black pepper
 - 1 tablespoon honey
+- About ½ cup water
 
 **Each sandwich**
 
@@ -39,10 +40,12 @@ Makes 10 sandwiches.
 ## Steps
 
 1. Trim the extra fat off the roast and put it in the slow cooker.
-2. Pour in the pepperoncini, liquid and all. Sprinkle the salt, Italian
-   seasoning, garlic powder, onion powder, pepper and honey over the top and
-   stir lightly.
-3. Cook on **low for 6 to 8 hours**, until the beef shreds easily.
+2. Pour in the pepperoncini, liquid and all. Add about ½ cup of water, or
+   enough that the liquid comes about halfway up the side of the roast.
+   Sprinkle the salt, Italian seasoning, garlic powder, onion powder, pepper
+   and honey over the top and stir lightly.
+3. Cook on **low for 12 hours**. That's the key. The long, slow cook is what
+   makes it fall-apart tender, and it gives you plenty of juice for dipping.
 4. Shred the beef right in the slow cooker and mix it into the juices.
 5. To serve, split a roll, pile on the beef, and top with a slice of provolone.
    Set it open-faced on a baking sheet and broil until the cheese melts and
