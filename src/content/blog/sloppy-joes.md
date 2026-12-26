@@ -7,7 +7,7 @@ tags: ['recipe', 'sloppy-joes', 'sandwich', 'dinner', 'beef', 'quick']
 draft: false
 ---
 
-A fast weeknight sandwich. Mix the sauce in a measuring cup, brown the beef
+These are great homemade sloppy joes. A fast weeknight sandwich: mix the sauce in a measuring cup, brown the beef
 with some garlic, pour the sauce over, and let it simmer. It takes about 20
 minutes start to finish, with 5 minutes of prep and 15 of cooking.
 
