@@ -37,7 +37,7 @@ Makes 4 sandwiches.
 
 **To serve**
 
-- Hamburger buns
+- Hamburger buns (we like Artesano bakery buns)
 - Sliced pickles
 
 ## Steps
