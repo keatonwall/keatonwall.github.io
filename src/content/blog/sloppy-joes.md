@@ -22,7 +22,7 @@ Makes 4 sandwiches.
 
 - 8 ounces tomato sauce
 - ½ cup ketchup
-- 1 to 4 tablespoons brown sugar
+- 1 tablespoon brown sugar (up to 4 if you like it sweeter)
 - 2 tablespoons Worcestershire sauce
 - 1 teaspoon prepared mustard
 - ½ teaspoon garlic powder
@@ -33,7 +33,7 @@ Makes 4 sandwiches.
 
 - A few drops of olive oil
 - 2 cloves garlic, minced
-- 1 pound ground beef (or ground turkey)
+- 1 pound 93/7 ground beef (or ground turkey)
 
 **To serve**
 
@@ -59,18 +59,20 @@ Estimated per sandwich (4 servings), with a standard hamburger bun:
 
 | Calories | Protein | Carbs | Fat |
 |---|---|---|---|
-| ~440 | 27g | 49g (about 2g fiber) | 15g |
+| ~380 | 30g | 45g (about 2g fiber) | 9g |
 
-The filling alone is about 295 calories, 22g protein, 22g carbs and 13g fat per
-serving. These are estimates from standard nutrition data for each ingredient,
-assuming 85/15 ground beef (browned and drained) and 2 tablespoons of brown
-sugar, so treat them as ballpark numbers. The source lists 266 calories per
-serving, which likely leaves out the bun. Leaner beef or turkey brings the fat
-down, and each extra tablespoon of brown sugar adds about 13 calories per
+The filling alone is about 235 calories, 25g protein, 18g carbs and 7g fat per
+serving, which is about 166 grams (a doubled batch weighed 1,334 grams cooked).
+These are estimates from standard nutrition data for each ingredient, assuming
+93/7 ground beef (browned and drained) and 1 tablespoon of brown sugar, so treat
+them as ballpark numbers. The source lists 266 calories per serving, which
+likely leaves out the bun. An Artesano bakery bun brings the sandwich to about
+425 calories. With 85/15 beef, the filling is closer to 280 calories and 13g fat
+per serving. Each extra tablespoon of brown sugar adds about 13 calories per
 sandwich.
 
 ## Notes
 
-- **Brown sugar to taste.** Start at the low end and add more if you like it
+- **Brown sugar to taste.** We use 1 tablespoon. Add more if you like it
   sweeter.
 - **Turkey works** in place of the beef.
