@@ -49,6 +49,11 @@ Weigh out **68g** of dough per cookie (that's 11 big ones) and
 space them 2 inches apart. Bake **9-11 minutes**, until the tops are slightly
 golden brown.
 
+I find **10 minutes is perfect** for 68g cookies. They'll look slightly doughy
+when they come out, and that's what you want. Leave them on the cookie sheet and
+they'll finish cooking there. You get the perfect cookie: soft on the inside,
+slightly crispy on the outside.
+
 ## Macros
 
 Estimated per cookie (68g of dough, 11 cookies):
