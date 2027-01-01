@@ -11,6 +11,8 @@ This is a spiral ham with a crisp, spiced brown sugar crust. It bakes low under
 foil, then gets a few quick rounds under the broiler and a glaze made from its
 own drippings.
 
+The recipe comes from Easton Gray.
+
 ## Ingredients
 
 - 1 spiral sliced ham (times below are for about 11 pounds)
