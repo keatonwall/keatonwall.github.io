@@ -1,5 +1,6 @@
 ---
 title: Panera Copycat Broccoli Cheddar Soup (with chicken)
+source: Alisha Gray
 note: One pot, about 25 minutes plus cooking the chicken. Adding diced chicken for more protein.
 addedDate: 2027-01-01
 tried: false
