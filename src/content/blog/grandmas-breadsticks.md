@@ -12,7 +12,8 @@ Shape them, top them, let them rise, and bake.
 
 ## Ingredients
 
-She doesn't measure the toppings, so go by eye. One roll makes one breadstick.
+There are no set amounts here, so top them to taste. One roll makes one
+breadstick.
 
 - Rhodes frozen dinner rolls, thawed
 - Butter, for the cookie sheet and for brushing
