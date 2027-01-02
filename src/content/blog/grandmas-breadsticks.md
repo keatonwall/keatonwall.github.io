@@ -10,6 +10,8 @@ draft: false
 My grandma makes these from frozen Rhodes rolls, so there's no dough to mix.
 Shape them, top them, let them rise, and bake.
 
+The recipe comes from my grandma, Julie Larson.
+
 ## Ingredients
 
 There are no set amounts here, so top them to taste. One roll makes one
